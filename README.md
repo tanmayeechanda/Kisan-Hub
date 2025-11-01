@@ -1,4 +1,4 @@
-<h1 align="center" id="title">🌾 ArogyaKrishi 🌾 </h1>
+<h1 align="center" id="title">🌾 KisaanHub 🌾 </h1>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6b22e194-0e53-41a1-a33c-0a0b204e8999" alt="image">
@@ -19,8 +19,8 @@
 - [Live Demos](#-live-demos-web-and-app)
 - [Presentation](#-presentation)
 - [Research and References](#-research-and-references-some-proven-theories-which-validate-this-poc)
-- [Problem ArogyaKrishi Addresses and Solves](#️-problem-arogyakrishi-addresses-and-solves-)
-- [Features](#-features-arogya-krishi-comes-with-)
+- [Problem KisaanHub Addresses and Solves](#️-problem-kisaanhub-addresses-and-solves-)
+- [Features](#-features-kisaanhub-comes-with-)
 - [Tech Stack Used](#-built-with)
 - [Installation Steps](#️-installation-steps)
 - [Feasibility Analysis](#-feasibility-analysis)
@@ -150,7 +150,7 @@ Arogya_Krishi_MVP/
 **Video Explanation**
 
 
-<p>Experience ArogyaKrishi in action: <a href="https://youtu.be/3QF3YqDrADk?si=-2UMqBPD-tG8_xc-" target="_blank">Watch the Demo   (Web APP Demo) </a></p>
+<p>Experience KisaanHub in action: <a href="https://youtu.be/3QF3YqDrADk?si=-2UMqBPD-tG8_xc-" target="_blank">Watch the Demo   (Web APP Demo) </a></p>
 
 ### 📲 App Demo : (Under Developement Phase)
 
@@ -178,25 +178,25 @@ sciencedirect.com/science/article/pii/S2666154323002715
 
 
 
-## ✅❇️  Problem  ArogyaKrishi Addresses and Solves :
+## ✅❇️  Problem  KisaanHub Addresses and Solves :
 
-**Arogya Krishi is an agricultural application that addresses critical challenges faced by farmers, including crop disease detection, optimal crop recommendations, and soil health assessment. It provides tailored fertilizer suggestions and integrates real-time weather data to help farmers make informed decisions. With a user-friendly interface and community engagement features, Arogya Krishi empowers farmers to enhance productivity and sustainability in their agricultural practices.**
+**KisaanHub is an agricultural application that addresses critical challenges faced by farmers, including crop disease detection, optimal crop recommendations, and soil health assessment. It provides tailored fertilizer suggestions and integrates real-time weather data to help farmers make informed decisions. With a user-friendly interface and community engagement features, KisaanHub empowers farmers to enhance productivity and sustainability in their agricultural practices.**
 
 
-### Arogya Krishi: Problem Descriptions and Solutions
+### KisaanHub: Problem Descriptions and Solutions
 
-Arogya Krishi is a comprehensive agricultural application designed to address various challenges faced by farmers and agricultural stakeholders. Below are the key problems it addresses and the solutions it provides:
+KisaanHub is a comprehensive agricultural application designed to address various challenges faced by farmers and agricultural stakeholders. Below are the key problems it addresses and the solutions it provides:
 
 **1. Crop Disease Detection:**
 
 Problem: Farmers often struggle to identify diseases affecting their crops, leading to reduced yields and economic losses. Early detection is crucial for effective management and treatment.
 
-Solution: Arogya Krishi utilizes advanced image classification techniques powered by machine learning to analyze images of crops. The application can accurately identify diseases and provide detailed information about the disease, enabling farmers to take timely action.
+Solution: KisaanHub utilizes advanced image classification techniques powered by machine learning to analyze images of crops. The application can accurately identify diseases and provide detailed information about the disease, enabling farmers to take timely action.
 
 **2. Crop Recommendation:**
 
 Problem: Farmers may lack knowledge about which crops are best suited for their specific soil types and climatic conditions, leading to poor crop choices and low productivity.
-Solution: The application offers crop recommendation features based on soil analysis and environmental factors. By analyzing soil characteristics and local climate data, Arogya Krishi suggests optimal crops that can thrive in the given conditions, enhancing productivity and profitability.
+Solution: The application offers crop recommendation features based on soil analysis and environmental factors. By analyzing soil characteristics and local climate data, KisaanHub suggests optimal crops that can thrive in the given conditions, enhancing productivity and profitability.
 
 **3.) Fertilizer Recommendations:**
 
@@ -206,12 +206,12 @@ Solution: The application generates tailored fertilizer recommendations based on
 **4. Weather Data Integration:**
 
 Problem: Farmers need access to real-time weather data to make informed decisions about planting, irrigation, and harvesting. Lack of timely weather information can lead to crop losses.
-Solution: Arogya Krishi integrates weather data from reliable sources, providing farmers with current weather conditions, forecasts, and alerts. This information helps farmers plan their activities more effectively, reducing risks associated with adverse weather.
+Solution: KisaanHub integrates weather data from reliable sources, providing farmers with current weather conditions, forecasts, and alerts. This information helps farmers plan their activities more effectively, reducing risks associated with adverse weather.
 
 **6. User-Friendly Interface:**
 
 Problem: Many agricultural technologies are complex and difficult for farmers to use, especially those with limited technical knowledge.
-Solution: Arogya Krishi is designed with a user-friendly interface that simplifies navigation and usage. It provides clear instructions and visual aids, making it accessible to farmers of all backgrounds.
+Solution: KisaanHub is designed with a user-friendly interface that simplifies navigation and usage. It provides clear instructions and visual aids, making it accessible to farmers of all backgrounds.
 
 **7. Community and Knowledge Sharing:**
 
@@ -219,7 +219,7 @@ Problem: Farmers often work in isolation and may lack access to shared knowledge
 Solution: The application can facilitate community engagement by allowing users to share their experiences, tips, and best practices. This fosters a sense of community and encourages collaborative learning among farmers.
 
   
-## 🧐 Features  (ArogyaKrishi Comes with) :
+## 🧐 Features  (KisaanHub Comes with) :
 
 **Here're some of the project's best features:**
 
